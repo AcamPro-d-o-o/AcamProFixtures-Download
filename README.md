@@ -39,7 +39,8 @@ To add them:
 
 ## Licence
 
-No separate licence is needed: this version runs with every Mastercam 2027 licence until 31. 12. 2026. Each version
-works until the date in its release notes.
+No separate licence is needed: AcamPro Fixtures runs with every Mastercam 2027 licence whose maintenance (Connect) is
+active, with no end date. In Slovenia and the other ex-Yugoslav countries it runs only for ACAM PRO customers. A licence
+file (`.acamlic`) from ACAM PRO d.o.o. is installed in the add-in's Settings.
 
 Contact: info@acampro.si · [https://www.mastercam.si](https://www.mastercam.si)
