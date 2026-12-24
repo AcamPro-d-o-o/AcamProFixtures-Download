@@ -21,6 +21,8 @@ This page holds the installer, the user guide and a fixture library.
 2. Run the setup and confirm the administrator question. It installs the add-in into Mastercam 2027's shared folder
    and the fixture library `AcamPro Fixtures`. A newer setup updates an installed one in place; your library and
    settings stay.
+   **Shared folder on a server** (`\\server\...`): run the setup on every PC. The library goes into the shared folder,
+   the add-in into Mastercam's `chooks` folder on the PC (Mastercam 2027 cannot load it from a network path).
 3. Start Mastercam and add the **AcamPro Fixtures** command to the ribbon (File > Options > Customize Ribbon,
    category Add-Ins).
 
